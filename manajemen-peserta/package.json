@@ -1,0 +1,17 @@
+{
+  "name": "manajemen-peserta",
+  "version": "1.0.0",
+  "description": "Training Management System For Brainmatics",
+  "main": "index.js",
+  "scripts": {
+    "start": "node main.js",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "es6",
+    "lms"
+  ],
+  "author": "dwiyoga",
+  "license": "MIT",
+  "type": "module"
+}
